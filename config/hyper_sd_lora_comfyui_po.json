@@ -1,0 +1,7 @@
+{
+  "package": "hyper-sd-lora-comfyui-portable",
+  "target": "Hyper-SD LoRA - SD1.5",
+  "version": "v2.7.3",
+  "arch": "x86_64",
+  "salt": "5fe426"
+}
