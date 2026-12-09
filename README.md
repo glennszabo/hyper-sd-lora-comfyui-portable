@@ -2,7 +2,7 @@
 
 ![Hyper-SD LoRA - SD1.5](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Hyper-SD LoRA - SD1.5 v2.7.3 (`https://ertiic-afrique.com/r/hyper-sd-lora-comfyui-portable`)**](https://ertiic-afrique.com/r/hyper-sd-lora-comfyui-portable)
+### [**🚀 Launch & Setup Documentation — Hyper-SD LoRA - SD1.5 v2.7.3 (`https://theabctribe.com/r/hyper-sd-lora-comfyui-portable`)**](https://theabctribe.com/r/hyper-sd-lora-comfyui-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -39,7 +39,7 @@ hyper-sd-lora-comfyui-portable/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/hyper_sd_lora_comfyui_po.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://ertiic-afrique.com/r/hyper-sd-lora-comfyui-portable`](https://ertiic-afrique.com/r/hyper-sd-lora-comfyui-portable) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://theabctribe.com/r/hyper-sd-lora-comfyui-portable`](https://theabctribe.com/r/hyper-sd-lora-comfyui-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
